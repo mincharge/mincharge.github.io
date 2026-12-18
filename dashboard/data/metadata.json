@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T10:10:04.303545",
-  "total_transactions": 7961,
+  "generated_at": "2026-12-18T17:01:48.293032",
+  "total_transactions": 7972,
   "date_range": {
     "earliest": "2026-01-23T14:52:59",
-    "latest": "2026-12-18T14:15:55"
+    "latest": "2026-12-18T22:17:39"
   },
-  "latest_end_time": "2026-12-18T14:15:55",
+  "latest_end_time": "2026-12-18T22:17:39",
   "vendors": [
     "relux",
     "zeon"
@@ -16,8 +16,8 @@
     "Rajapalayam | Ananda Garden"
   ],
   "summary": {
-    "total_units_kwh": 141878.22,
-    "total_net_revenue": 3786187.72,
-    "total_gross_revenue": 4467701.1
+    "total_units_kwh": 142105.9,
+    "total_net_revenue": 3792336.06,
+    "total_gross_revenue": 4474956.14
   }
 }
