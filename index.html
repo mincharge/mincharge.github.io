@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>MinCharge Ventures — EV Charging for Apartments & Offices</title>
+  <title>MinCharge Ventures — EV Charging for Parking Lots, Apartments, Offices & Malls</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0b0f15" />
-  <meta name="description" content="MinCharge Ventures provides turnkey EV charging installation and operations for small to medium apartment and office buildings. Zero capex options, flexible billing, end-to-end operations." />
-  <meta property="og:title" content="MinCharge Ventures — EV Charging for Apartments & Offices" />
-  <meta property="og:description" content="Turnkey EV charging. We invest, install, operate. You earn rent and/or power fees. App & RFID billing. Perfect for apartments, offices, restaurants, and business hubs." />
+  <meta name="description" content="MinCharge Ventures installs and operates EV charging infrastructure at parking lots, apartment complexes, offices, shopping complexes, hotels, lodges, inns and restaurants. Turnkey installation, operations and billing." />
+  <meta property="og:title" content="MinCharge Ventures — EV Charging for Parking Lots, Apartments, Offices & Malls" />
+  <meta property="og:description" content="EV charging infrastructure for properties with parking: apartments, offices, malls, hotels, lodges and inns. We install and operate, you share in the revenue." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'><rect width='100%25' height='100%25' fill='%230b0f15'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%2300ffa3' font-family='Segoe UI, Roboto, Arial' font-size='64'>MinCharge Ventures</text></svg>" />
+  <meta property="og:image" content="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'><rect width='100%25' height='100%25' fill='%230b0f15'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23e7c200' font-family='Segoe UI, Roboto, Arial' font-size='64'>MinCharge Ventures</text></svg>" />
 
   <style>
     :root{
@@ -18,9 +18,9 @@
       --panel: #0f1623;
       --text: #e8eef9;
       --muted: #9bb0c9;
-      --primary: #00ffa3;
-      --primary-2: #6e7dff;
-      --accent: #8a5cff;
+      --primary: #e7c200;
+      --primary-2: #4a8bd0;
+      --accent: #4a8bd0;
       --danger: #ff3d6e;
       --ring: 0 0 0 2px color-mix(in oklab, var(--primary) 35%, transparent);
       --shadow-1: 0 10px 40px color-mix(in oklab, black 30%, transparent);
@@ -29,8 +29,8 @@
       --radius-lg: 24px;
       --maxw: 1200px;
       --grad-1: conic-gradient(from 180deg at 50% 50%, #0f1623, #111a2b, #0b0f15);
-      --grad-2: radial-gradient(1200px 600px at 100% 0%, rgba(110,125,255,.15), transparent 50%),
-                radial-gradient(900px 600px at 0% 100%, rgba(0,255,163,.15), transparent 55%);
+      --grad-2: radial-gradient(1200px 600px at 100% 0%, rgba(42,96,153,.15), transparent 50%),
+                radial-gradient(900px 600px at 0% 100%, rgba(231,194,0,.15), transparent 55%);
     }
     *{box-sizing:border-box}
     html,body{height:100%}
@@ -39,8 +39,8 @@
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
       color:var(--text);
       background:
-        radial-gradient(900px 600px at -10% -10%, rgba(138,92,255,.18), transparent 35%),
-        radial-gradient(900px 800px at 110% 110%, rgba(0,255,163,.18), transparent 45%),
+        radial-gradient(900px 600px at -10% -10%, rgba(42,96,153,.18), transparent 35%),
+        radial-gradient(900px 800px at 110% 110%, rgba(231,194,0,.18), transparent 45%),
         var(--grad-1);
       background-color: var(--bg);
       letter-spacing: 0.2px;
@@ -66,12 +66,17 @@
     .brand .logo{
       width:34px; height:34px; display:grid; place-items:center;
       border-radius: 10px;
-      background: linear-gradient(135deg, rgba(0,255,163,.18), rgba(110,125,255,.18));
+      background: linear-gradient(135deg, rgba(231,194,0,.18), rgba(42,96,153,.18));
       box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 6px 30px rgba(0,0,0,.35);
     }
+    .brand .logo.has-img{
+      width:64px; height:44px; padding:0;
+      background:none; box-shadow:none; border-radius:0;
+    }
+    .brand .logo img{width:100%; height:100%; object-fit:contain; display:block}
     .brand span{font-size: 1.05rem}
     .nav-links{
-      display:flex; gap: 20px; align-items:center; flex-wrap: wrap;
+      display:flex; gap: 2px; align-items:center; flex-wrap: wrap;
     }
     .nav-links a{
       color: var(--text); opacity:.92; font-size:.95rem;
@@ -79,12 +84,12 @@
     }
     .nav-links a:hover{background:rgba(255,255,255,.06)}
     .cta{
-      background: linear-gradient(135deg, var(--primary), #2cffd2);
-      color:#07130e; font-weight: 700; border:none; border-radius: 12px;
-      padding: 10px 16px; cursor: pointer; box-shadow: 0 10px 30px rgba(0,255,163,.25);
+      background: linear-gradient(135deg, var(--primary), #f4d94e);
+      color:#14110a; font-weight: 700; border:none; border-radius: 12px;
+      padding: 10px 16px; cursor: pointer; box-shadow: 0 10px 30px rgba(231,194,0,.25);
     }
     .cta.secondary{
-      background: linear-gradient(135deg, rgba(110,125,255,.25), rgba(138,92,255,.25));
+      background: linear-gradient(135deg, rgba(42,96,153,.25), rgba(42,96,153,.25));
       color: var(--text); border: 1px solid rgba(255,255,255,.08);
       box-shadow: none;
     }
@@ -103,12 +108,12 @@
       font-weight: 800;
       background: linear-gradient(180deg, #e8eef9, #b8c6dd 60%, #a4b3cd);
       background-clip: text; -webkit-background-clip: text; color: transparent;
-      text-shadow: 0 2px 16px rgba(110,125,255,.15);
+      text-shadow: 0 2px 16px rgba(42,96,153,.15);
     }
     .headline strong{
-      background: linear-gradient(135deg, var(--primary), #8a5cff 85%);
+      background: linear-gradient(135deg, var(--primary), #4a8bd0 85%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
-      filter: drop-shadow(0 6px 24px rgba(0,255,163,.25));
+      filter: drop-shadow(0 6px 24px rgba(231,194,0,.25));
     }
     .sub{
       color: var(--muted); font-size: clamp(1rem, 2vw, 1.15rem); margin-bottom: 22px;
@@ -122,40 +127,49 @@
       display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius: 999px;
       background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
     }
-    .phone{
-      aspect-ratio: 10/17; width: min(420px, 92%); justify-self:end;
-      border-radius: 36px; position: relative; overflow: hidden;
+    .wheel{ width: min(520px, 100%); justify-self:end; position:relative }
+    .wheel-viewport{
+      overflow:hidden; border-radius: var(--radius-lg);
+      border:1px solid rgba(255,255,255,.12);
       background: linear-gradient(180deg, #111827, #0b0f15);
-      border: 1px solid rgba(255,255,255,.12);
-      box-shadow: inset 0 0 60px rgba(255,255,255,.04), 0 20px 120px rgba(0,0,0,.6), 0 0 0 12px rgba(255,255,255,.03);
+      box-shadow: 0 20px 80px rgba(0,0,0,.55);
     }
-    .phone .screen{
-      position:absolute; inset:16px; border-radius: 26px; overflow: hidden;
-      background: linear-gradient(180deg, #0f1725, #0b1220);
-      border: 1px solid rgba(255,255,255,.06);
+    .wheel-track{ display:flex; transition: transform .6s cubic-bezier(.22,.8,.3,1) }
+    .wheel-slide{ flex:0 0 100%; margin:0; min-width:0 }
+    .wheel-img{
+      position:relative; aspect-ratio: 16/9; overflow:hidden;
+      background:
+        radial-gradient(400px 260px at 20% 20%, rgba(42,96,153,.55), transparent 70%),
+        radial-gradient(360px 240px at 85% 85%, rgba(231,194,0,.28), transparent 70%),
+        #0f1725;
     }
-    .ui{
-      position:absolute; inset:0; padding:18px; display:flex; flex-direction:column; gap:14px;
-      color: #d8e6ff;
-      font-size: 12px;
+    .wheel-img img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block }
+    .wheel-num{
+      position:absolute; top:14px; left:14px; z-index:2;
+      width:34px; height:34px; border-radius:50%; display:grid; place-items:center;
+      font-weight:800; color:#14110a; background: var(--primary);
+      box-shadow: 0 6px 20px rgba(0,0,0,.4);
     }
-    .ui .row{display:flex; gap:10px}
-    .ui .chip{
-      flex:1; padding:10px; border-radius: 12px; background: rgba(255,255,255,.04);
-      border: 1px solid rgba(255,255,255,.07);
+    .wheel-slide figcaption{ padding:14px 18px 18px; display:grid; gap:4px }
+    .wheel-slide figcaption b{ font-size:1.05rem }
+    .wheel-slide figcaption span{ color: var(--muted); font-size:.95rem; line-height:1.45 }
+    .wheel-controls{ display:flex; align-items:center; justify-content:center; gap:14px; margin-top:14px }
+    .wheel-btn{
+      width:38px; height:38px; border-radius:50%; cursor:pointer; font-size:22px; line-height:1;
+      color:var(--text); background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14);
     }
-    .ui .meter{
-      height: 10px; border-radius: 999px; background: rgba(255,255,255,.06);
-      overflow: hidden; position: relative;
+    .wheel-btn:hover{ background: rgba(255,255,255,.12) }
+    .wheel-btn:focus-visible, .wheel-dot:focus-visible{ outline:none; box-shadow: var(--ring) }
+    .wheel-dots{ display:flex; gap:8px }
+    .wheel-dot{
+      width:10px; height:10px; padding:0; border-radius:999px; cursor:pointer;
+      background: rgba(255,255,255,.25); border:0; transition: width .25s, background .25s;
     }
-    .ui .meter span{
-      position:absolute; inset:0; width: 66%; background: linear-gradient(90deg, var(--primary), #74ffd7);
-      box-shadow: 0 0 20px rgba(0,255,163,.35) inset;
-    }
+    .wheel-dot[aria-selected="true"]{ width:26px; background: var(--primary) }
     .glow-orb{
       position:absolute; width: 900px; height: 900px; border-radius: 9999px; filter: blur(80px);
-      background: radial-gradient(circle at 40% 40%, rgba(110,125,255,.2), transparent 50%),
-                  radial-gradient(circle at 60% 60%, rgba(0,255,163,.22), transparent 50%);
+      background: radial-gradient(circle at 40% 40%, rgba(42,96,153,.2), transparent 50%),
+                  radial-gradient(circle at 60% 60%, rgba(231,194,0,.22), transparent 50%);
       top: -380px; right: -420px; pointer-events: none; opacity:.7;
       transform: translateZ(0);
       animation: float 14s ease-in-out infinite alternate;
@@ -192,7 +206,7 @@
     .card:hover{ box-shadow: 0 18px 60px rgba(0,0,0,.45) }
     .icon{
       width: 42px; height: 42px; border-radius: 12px; display:grid; place-items:center; flex: none;
-      background: linear-gradient(135deg, rgba(0,255,163,.18), rgba(110,125,255,.18));
+      background: linear-gradient(135deg, rgba(231,194,0,.18), rgba(42,96,153,.18));
       border: 1px solid rgba(255,255,255,.1);
       box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
     }
@@ -224,7 +238,7 @@
       background: transparent; color: var(--text); opacity:.8; padding: 8px 14px; border:0; cursor:pointer; font-weight:600
     }
     .toggle button.active{
-      background: linear-gradient(135deg, rgba(0,255,163,.25), rgba(110,125,255,.25));
+      background: linear-gradient(135deg, rgba(231,194,0,.25), rgba(42,96,153,.25));
       opacity:1
     }
     .pricing-note{color: var(--muted); margin-top: 8px; font-size:.95rem}
@@ -250,7 +264,7 @@
     @media (max-width: 680px){ .result{grid-template-columns: 1fr 1fr} }
     .kpi{
       padding: 14px; border-radius: var(--radius-sm);
-      background: linear-gradient(135deg, rgba(0,255,163,.1), rgba(110,125,255,.1));
+      background: linear-gradient(135deg, rgba(231,194,0,.1), rgba(42,96,153,.1));
       border:1px solid rgba(255,255,255,.12);
     }
     .kpi b{display:block; font-size: 1.3rem; margin-top: 4px}
@@ -319,6 +333,7 @@
       .nav{ padding: 10px 0 }
       .brand{ flex: 1 1 auto; min-width: 0 }
       .brand .logo{ width: 30px; height: 30px }
+      .brand .logo.has-img{ width:52px; height:36px }
       .brand span{ font-size: 1rem }
       .nav-toggle{ display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-left:auto }
       .nav-links{
@@ -348,7 +363,7 @@
 
     /* hero tweaks */
     @media (max-width: 980px){
-      .phone{ justify-self: center; width: min(460px, 100%) }
+      .wheel{ justify-self: center; width: min(560px, 100%) }
     }
     @media (max-width: 420px){
       .hero-cta a{ flex: 1 1 100%; text-align:center }
@@ -383,8 +398,8 @@
   <header>
     <div class="container nav">
       <div class="brand">
-        <div class="logo" aria-hidden="true">
-          <img src="mincharge.ventures.png" alt="" style="width:100%; height:100%; object-fit:contain; border-radius:10px" loading="lazy" />
+        <div class="logo has-img">
+          <img src="graphics/mincharge_logo.svg" alt="MinCharge Ventures logo" width="64" height="44" />
         </div>
         <span>MinCharge Ventures</span>
       </div>
@@ -395,6 +410,8 @@
         </svg>
       </button>
       <nav id="primary-nav" class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#trends">Why now</a>
         <a href="#benefits">Benefits</a>
         <a href="#model">How it works</a>
         <a href="#capabilities">Capabilities</a>
@@ -408,76 +425,103 @@
 
   <main>
     <section class="hero">
+      <div class="glow-orb" aria-hidden="true"></div>
       <div class="container grid">
         <div>
-          <div class="eyebrow"><span aria-hidden="true">⚡</span> EV Charging for Apartments & Offices</div>
+          <div class="eyebrow"><span aria-hidden="true">⚡</span> Future-ready parking for your property</div>
           <h1 class="headline">
-            Power up your property with <strong>smart, zero‑capex</strong> EV charging.
+            Upgrade your parking spaces into <strong>EV charging stations</strong> and add value to your property.
           </h1>
           <p class="sub">
-            MinCharge Ventures designs, funds, installs, and operates EV charging for small to medium buildings.
-            We invest in the equipment, you provide an electrical connection. Flexible rent or per‑kWh models.
-            App or RFID billing. Fully managed, end‑to‑end.
+            Electric vehicle adoption is accelerating, and EV owners increasingly choose where to live, work, shop and stay
+            based on charging availability. MinCharge Ventures designs, installs and operates charging infrastructure at your property,
+            managing equipment, uptime and billing end to end. You provide the parking space and an electrical connection, and you share
+            in the revenue the chargers generate.
           </p>
           <div class="hero-cta">
             <a class="cta" href="#contact">Request a proposal</a>
             <a class="cta secondary" href="#model">See how it works</a>
           </div>
           <div class="statbar">
-            <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v6M6.2 6.2l4.2 4.2M2 12h6m9.8-5.8-4.2 4.2M12 22v-6m9-4h-6" stroke="#7bd5c0" stroke-width="2" stroke-linecap="round"/></svg> OCPP‑ready</span>
-            <span class="pill">App & RFID billing</span>
-            <span class="pill">Apartments, offices, restaurants, hubs</span>
+            <span class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v6M6.2 6.2l4.2 4.2M2 12h6m9.8-5.8-4.2 4.2M12 22v-6m9-4h-6" stroke="#f4d94e" stroke-width="2" stroke-linecap="round"/></svg> Works with any standard EV charger</span>
+            <span class="pill">Pay by app or card</span>
+            <span class="pill">Parking lots, apartments, offices, malls, hotels, restaurants</span>
           </div>
         </div>
-        <div class="phone reveal" aria-hidden="true">
-          <div class="glow-orb"></div>
-          <div class="screen">
-            <div class="ui">
-              <div class="row">
-                <div class="chip" style="flex:2">
-                  <b style="display:block; font-size:13px">Session • B2‑07</b>
-                  <div class="meter" aria-hidden="true"><span style="width:68%"></span></div>
-                </div>
-                <div class="chip">
-                  <div style="display:flex; align-items:center; gap:6px">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 7h7l2 2h3v8H6z" stroke="#9ec5ff" stroke-width="1.4"/></svg>
-                    <span>RFID</span>
-                  </div>
-                </div>
-              </div>
-              <div class="chip">
-                <div style="display:flex; align-items:center; justify-content:space-between">
-                  <div>
-                    <div style="opacity:.8">Energy</div>
-                    <b style="font-size:20px">18.6 kWh</b>
-                  </div>
-                  <div style="text-align:right">
-                    <div style="opacity:.8">Cost</div>
-                    <b style="font-size:20px">₹ 223</b>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="chip">
-                  <div style="display:flex; align-items:center; gap:6px"><span class="pill" style="background:rgba(0,255,163,.12); border-color:rgba(0,255,163,.3)">Live</span> Charger A‑03</div>
-                </div>
-                <div class="chip">
-                  <div class="meter" aria-hidden="true"><span style="width:42%"></span></div>
-                </div>
-              </div>
-              <div class="chip">
-                <div style="display:flex; gap:10px">
-                  <div class="pill" style="background: rgba(255,255,255,.06)">Start</div>
-                  <div class="pill" style="background: rgba(255,255,255,.06)">Stop</div>
-                  <div class="pill" style="background: rgba(255,255,255,.06)">Wallet</div>
-                </div>
-              </div>
-              <div style="margin-top:auto; display:flex; align-items:center; justify-content:center; gap:8px; color:#9ec5ff">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="6" stroke="#74ffd7" stroke-width="1.4"/><path d="M12 8v4l3 2" stroke="#74ffd7" stroke-width="1.4" stroke-linecap="round"/></svg>
-                <span>Smart load management active</span>
-              </div>
+        <div class="wheel reveal" id="wheel" role="region" aria-roledescription="carousel" aria-label="How MinCharge works, step by step">
+          <div class="wheel-viewport">
+            <div class="wheel-track" id="wheel-track">
+              <figure class="wheel-slide" aria-roledescription="slide" aria-label="Step 1 of 4">
+                <div class="wheel-img"><span class="wheel-num">1</span><img src="graphics/working-model/_1_Power_supply.png" alt="A property's electrical panel and parking area being assessed for EV charging" /></div>
+                <figcaption><b>Power supply</b><span>You provide an electrical connection. We assess the load and plan any upgrades.</span></figcaption>
+              </figure>
+              <figure class="wheel-slide" aria-roledescription="slide" aria-label="Step 2 of 4">
+                <div class="wheel-img"><span class="wheel-num">2</span><img src="graphics/working-model/_2_Investment_and_installation.png" alt="MinCharge technicians installing EV chargers in a parking area" /></div>
+                <figcaption><b>Investment and installation</b><span>We fund and install the chargers, networking, safety equipment, signage and software.</span></figcaption>
+              </figure>
+              <figure class="wheel-slide" aria-roledescription="slide" aria-label="Step 3 of 4">
+                <div class="wheel-img"><span class="wheel-num">3</span><img src="graphics/working-model/_3_Operation_and_billing.png" alt="An EV owner starting a charging session with a phone app or RFID card" /></div>
+                <figcaption><b>Operation and billing</b><span>EV owners start sessions by app or RFID. We meter energy, bill users and maintain uptime.</span></figcaption>
+              </figure>
+              <figure class="wheel-slide" aria-roledescription="slide" aria-label="Step 4 of 4">
+                <div class="wheel-img"><span class="wheel-num">4</span><img src="graphics/working-model/_4_Revenue_share.png" alt="A property owner reviewing charging revenue and usage reports" /></div>
+                <figcaption><b>Revenue share</b><span>You receive fixed rent, a per-kWh margin, or both, aligned with your property strategy.</span></figcaption>
+              </figure>
             </div>
           </div>
+          <div class="wheel-controls">
+            <button type="button" class="wheel-btn" id="wheel-prev" aria-label="Previous step">&#8249;</button>
+            <div class="wheel-dots" id="wheel-dots" role="tablist" aria-label="Choose step"></div>
+            <button type="button" class="wheel-btn" id="wheel-next" aria-label="Next step">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container">
+        <div class="eyebrow">About MinCharge Ventures</div>
+        <h2 class="title">Charging infrastructure, delivered and operated end to end</h2>
+        <p class="muted" style="max-width:820px">
+          MinCharge Ventures is an EV charging infrastructure service provider. We install and operate charging stations across
+          commercial and residential properties, so owners can offer a modern amenity without taking on the technical and operational burden.
+        </p>
+        <div class="grid-3" style="margin-top:16px">
+          <div class="card reveal">
+            <h3>Our role</h3>
+            <p>We assess your site, supply and install the charging equipment, and manage monitoring, maintenance, user access and billing for the life of the installation.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Your role</h3>
+            <p>You provide suitable parking space and an electrical connection. We evaluate the load and recommend upgrades where they are needed.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Your return</h3>
+            <p>A share of charging revenue, a service your residents, tenants, guests and customers value, and a property positioned for the shift to electric mobility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="trends">
+      <div class="container">
+        <div class="eyebrow">Why now</div>
+        <h2 class="title">EV adoption is changing what properties are expected to offer</h2>
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3>Rising EV ownership</h3>
+            <p>Electric two-wheeler, three-wheeler and car sales continue to grow, supported by policy incentives, a widening choice of models and lower running costs. Every new EV owner needs a dependable place to charge.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Charging where vehicles park</h3>
+            <p>Most vehicles stand parked for hours at homes, offices, malls and hotels. Charging at these locations fits naturally into the day and is where demand is concentrated.</p>
+          </div>
+          <div class="card reveal">
+            <h3>An expected amenity</h3>
+            <p>Buyers, tenants, employers and travellers increasingly treat charging access as a standard facility, in the way they treat power backup, security or Wi-Fi.</p>
+          </div>
+        </div>
+        <div class="card reveal" style="margin-top:14px">
+          <h3>Hotels, lodges and inns: better visibility, more bookings</h3>
+          <p>Travellers in electric vehicles plan their routes around charging. Properties that offer on-site charging are easier to find in map, charging and booking searches, and they become a preferred stop for guests who would otherwise look elsewhere. For hospitality properties, on-site charging increases visibility, attracts longer stays and supports repeat business, while adding a new revenue stream from the parking area.</p>
         </div>
       </div>
     </section>
@@ -485,16 +529,16 @@
     <section id="benefits">
       <div class="container">
         <div class="eyebrow">Why MinCharge</div>
-        <h2 class="title">Benefits for building owners</h2>
+        <h2 class="title">Benefits for property owners</h2>
         <div class="grid-3">
           <div class="card reveal tilt">
             <div class="row">
               <div class="icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 13c0-5 4-9 9-9h3" stroke="#74ffd7" stroke-width="2" stroke-linecap="round"/><path d="M12 3v6l5-2" stroke="#b2c6ff" stroke-width="2" stroke-linecap="round"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 13c0-5 4-9 9-9h3" stroke="#f4d94e" stroke-width="2" stroke-linecap="round"/><path d="M12 3v6l5-2" stroke="#b2c6ff" stroke-width="2" stroke-linecap="round"/></svg>
               </div>
-              <h3>Zero upfront capex</h3>
+              <h3>We fund the equipment</h3>
             </div>
-            <p>We invest in chargers, networking, and software. You provide an electrical connection—simple.</p>
+            <p>We invest in the chargers, network and software platform. You provide the electrical connection, and we manage the rest.</p>
             <div class="badges">
               <span class="badge">Funded hardware</span>
               <span class="badge">Accelerated deployment</span>
@@ -503,11 +547,11 @@
           <div class="card reveal tilt">
             <div class="row">
               <div class="icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h11l3 3h2v10H4z" stroke="#9ec5ff" stroke-width="1.8"/><path d="M7 12h7M7 16h10" stroke="#74ffd7" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h11l3 3h2v10H4z" stroke="#9ec5ff" stroke-width="1.8"/><path d="M7 12h7M7 16h10" stroke="#f4d94e" stroke-width="1.8" stroke-linecap="round"/></svg>
               </div>
               <h3>Flexible, transparent billing</h3>
             </div>
-            <p>Choose fixed rent, per‑kWh pricing, or a hybrid. We support app and RFID access with or without wallets.</p>
+            <p>Choose fixed rent, per‑kWh pricing or a hybrid model. Users authenticate by app or RFID card, with or without wallets.</p>
             <div class="badges">
               <span class="badge">App & RFID</span>
               <span class="badge">Wallet optional</span>
@@ -516,11 +560,11 @@
           <div class="card reveal tilt">
             <div class="row">
               <div class="icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h10a2 2 0 0 1 2 2v12l-7-3-7 3V6a2 2 0 0 1 2-2z" stroke="#8a5cff" stroke-width="1.8"/><path d="M9 8h6" stroke="#74ffd7" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h10a2 2 0 0 1 2 2v12l-7-3-7 3V6a2 2 0 0 1 2-2z" stroke="#4a8bd0" stroke-width="1.8"/><path d="M9 8h6" stroke="#f4d94e" stroke-width="1.8" stroke-linecap="round"/></svg>
               </div>
               <h3>Turnkey operations</h3>
             </div>
-            <p>We handle design, permits, installation, O&M, and 24/7 support—so you focus on tenants and guests.</p>
+            <p>We manage design, permits, installation, operations, maintenance and round-the-clock support, so you can focus on your tenants, residents and guests.</p>
             <div class="badges">
               <span class="badge">Proactive monitoring</span>
               <span class="badge">SLA-backed uptime</span>
@@ -538,7 +582,7 @@
           <div class="step reveal">
             <span class="n">1</span>
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="#74ffd7" stroke-width="2" stroke-linecap="round"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="#f4d94e" stroke-width="2" stroke-linecap="round"/></svg></div>
               <h3>Power supply</h3>
             </div>
             <p class="muted">Building provides an electrical connection. We help assess load and plan upgrades if needed.</p>
@@ -554,7 +598,7 @@
           <div class="step reveal">
             <span class="n">3</span>
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 7h7l2 2h3v8H6z" stroke="#74ffd7" stroke-width="1.8"/><circle cx="9" cy="16" r="1.5" fill="#8a5cff"/><circle cx="16" cy="16" r="1.5" fill="#8a5cff"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 7h7l2 2h3v8H6z" stroke="#f4d94e" stroke-width="1.8"/><circle cx="9" cy="16" r="1.5" fill="#4a8bd0"/><circle cx="16" cy="16" r="1.5" fill="#4a8bd0"/></svg></div>
               <h3>Operate & bill</h3>
             </div>
             <p class="muted">App or RFID access, metered energy, wallet or direct pay, invoicing, and reconciliations.</p>
@@ -562,7 +606,7 @@
           <div class="step reveal">
             <span class="n">4</span>
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 8h16v10H4z" stroke="#8a5cff" stroke-width="1.6"/><path d="M4 8V6a2 2 0 0 1 2-2h8" stroke="#74ffd7" stroke-width="1.6"/><path d="M8 13h8" stroke="#74ffd7" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 8h16v10H4z" stroke="#4a8bd0" stroke-width="1.6"/><path d="M4 8V6a2 2 0 0 1 2-2h8" stroke="#f4d94e" stroke-width="1.6"/><path d="M8 13h8" stroke="#f4d94e" stroke-width="1.6" stroke-linecap="round"/></svg></div>
               <h3>Share revenue</h3>
             </div>
             <p class="muted">You receive fixed rent, per‑kWh margin, or both—aligned with your property strategy.</p>
@@ -573,14 +617,14 @@
         <div class="grid-3" style="grid-template-columns: 1fr 1fr; margin-top:16px">
           <div class="card reveal">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 7h7l2 2h3v8H6z" stroke="#74ffd7" stroke-width="1.8"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 7h7l2 2h3v8H6z" stroke="#f4d94e" stroke-width="1.8"/></svg></div>
               <h3>AC (slow) — amenity model</h3>
             </div>
             <p class="muted">For residents and employees. Building pays MinCharge a fixed monthly rent plus an operating charge (e.g., ₹2/kWh). Residents are billed near the building’s electricity tariff. No profit intent for building owners—focus on being EV‑friendly.</p>
           </div>
           <div class="card reveal">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="12" rx="2" stroke="#8a5cff" stroke-width="1.8"/><path d="M8 10h8M8 14h6" stroke="#74ffd7" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="12" rx="2" stroke="#4a8bd0" stroke-width="1.8"/><path d="M8 10h8M8 14h6" stroke="#f4d94e" stroke-width="1.8" stroke-linecap="round"/></svg></div>
               <h3>DC (fast) — pegged tariff</h3>
             </div>
             <p class="muted">For public‑facing, high‑turnover sites. Users pay a pegged ₹24/kWh. MinCharge receives ₹8/kWh; the remainder covers your power cost and potential margin.</p>
@@ -596,42 +640,42 @@
         <div class="grid-3">
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 19V6a2 2 0 0 1 2-2h6l4 4v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M13 4v4h4" stroke="#74ffd7" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 19V6a2 2 0 0 1 2-2h6l4 4v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M13 4v4h4" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
               <h3>Site survey & design</h3>
             </div>
             <p>Load study, layout, compliance, and future‑proofing with dynamic load management.</p>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h10a2 2 0 0 1 2 2v12l-7-3-7 3V6a2 2 0 0 1 2-2z" stroke="#8a5cff" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h10a2 2 0 0 1 2 2v12l-7-3-7 3V6a2 2 0 0 1 2-2z" stroke="#4a8bd0" stroke-width="1.7"/></svg></div>
               <h3>Procurement & install</h3>
             </div>
             <p>Hardware‑agnostic AC/DC chargers, signage, trenching, and commissioning with safety top of mind.</p>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#74ffd7" stroke-width="1.7"/><path d="M8 12h8M12 8v8" stroke="#9ec5ff" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#f4d94e" stroke-width="1.7"/><path d="M8 12h8M12 8v8" stroke="#9ec5ff" stroke-width="1.7" stroke-linecap="round"/></svg></div>
               <h3>Smart platform</h3>
             </div>
             <p>OCPP 1.6/2.0.1, remote diagnostics, firmware updates, user management, and open integrations.</p>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h11l3 3h2v10H4z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M8 13h8M8 17h10" stroke="#74ffd7" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h11l3 3h2v10H4z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M8 13h8M8 17h10" stroke="#f4d94e" stroke-width="1.7" stroke-linecap="round"/></svg></div>
               <h3>Billing & wallets</h3>
             </div>
             <p>App‑based or RFID‑based access with or without dedicated wallets; GST invoices and settlements.</p>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 3 14h7l-1 8 10-12h-7l1-8Z" stroke="#8a5cff" stroke-width="1.5"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 3 14h7l-1 8 10-12h-7l1-8Z" stroke="#4a8bd0" stroke-width="1.5"/></svg></div>
             <h3>Operations & SLA</h3>
             </div>
             <p>Proactive monitoring, field service network, and guaranteed uptime with round‑the‑clock support.</p>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 10h6v10H4zM14 4h6v16h-6z" stroke="#74ffd7" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 10h6v10H4zM14 4h6v16h-6z" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
               <h3>Proven in restaurants & hubs</h3>
             </div>
             <p>Extensive experience deploying chargers at restaurants and business hubs with high, diverse demand.</p>
@@ -643,32 +687,59 @@
     <section id="solutions">
       <div class="container">
         <div class="eyebrow">Where it fits</div>
-        <h2 class="title">Tailored solutions for your property type</h2>
+        <h2 class="title">Solutions for every kind of parking</h2>
         <div class="solutions">
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V9l8-5 8 5v11H4z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M9 20v-6h6v6" stroke="#74ffd7" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#9ec5ff" stroke-width="1.7"/><path d="M10 17V8h3a2.5 2.5 0 0 1 0 5h-3" stroke="#f4d94e" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <div>
+                <h4>Parking lot owners</h4>
+                <p class="muted">Convert parking inventory into a recurring revenue stream. We install and operate the chargers, and you earn a share of every charging session.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal tilt">
+            <div class="row">
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V9l8-5 8 5v11H4z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M9 20v-6h6v6" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
               <div>
                 <h4>Apartments</h4>
-                <p class="muted">Resident‑friendly access and billing, assigned or shared bays, fair energy metering.</p>
+                <p class="muted">Residents charge conveniently at home. Each user is billed only for the energy consumed, through an individual account.</p>
               </div>
             </div>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 20V6h12v14" stroke="#8a5cff" stroke-width="1.7"/><path d="M6 10h12M10 6v14" stroke="#74ffd7" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 20V6h12v14" stroke="#4a8bd0" stroke-width="1.7"/><path d="M6 10h12M10 6v14" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
               <div>
                 <h4>Offices</h4>
-                <p class="muted">Employee and visitor charging with usage policies, reports, and sustainability metrics.</p>
+                <p class="muted">Employees and visitors charge during the working day. Access policies and usage reports support your sustainability goals.</p>
               </div>
             </div>
           </div>
           <div class="card reveal tilt">
             <div class="row">
-              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 8h18M5 8v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8" stroke="#9ec5ff" stroke-width="1.7"/><path d="M8 4h8l1 4H7l1-4z" stroke="#74ffd7" stroke-width="1.7"/></svg></div>
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 8h14l-1 12H6L5 8z" stroke="#9ec5ff" stroke-width="1.7"/><path d="M9 8a3 3 0 0 1 6 0" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
+              <div>
+                <h4>Shopping complexes</h4>
+                <p class="muted">Customers who charge their vehicles stay longer on site. Charging gives shoppers another reason to choose your centre.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal tilt">
+            <div class="row">
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V6h10v14M14 11h6v9" stroke="#9ec5ff" stroke-width="1.7"/><path d="M7 9h4M7 13h4" stroke="#f4d94e" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <div>
+                <h4>Hotels, lodges & inns</h4>
+                <p class="muted">Stand out to EV-driving travellers. On-site charging improves your visibility in searches and gives guests a reason to book and stay longer.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal tilt">
+            <div class="row">
+              <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 8h18M5 8v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8" stroke="#9ec5ff" stroke-width="1.7"/><path d="M8 4h8l1 4H7l1-4z" stroke="#f4d94e" stroke-width="1.7"/></svg></div>
               <div>
                 <h4>Restaurants & hubs</h4>
-                <p class="muted">High‑turnover scenarios with short sessions and peak‑time control—our specialty.</p>
+                <p class="muted">High-turnover sites with short visits and peak-hour demand. This is where we have the most operating experience.</p>
               </div>
             </div>
           </div>
@@ -842,8 +913,11 @@
               <div class="field">
                 <label for="c-type">Property type</label>
                 <select id="c-type">
-                  <option>Apartment</option>
-                  <option>Office</option>
+                  <option>Parking lot</option>
+                  <option>Apartment complex</option>
+                  <option>Office space</option>
+                  <option>Shopping complex</option>
+                  <option>Hotel, lodge or inn</option>
                   <option>Restaurant</option>
                   <option>Business hub</option>
                   <option>Other</option>
@@ -861,18 +935,18 @@
             <h3>Contact</h3>
             <p class="muted">Prefer to talk? We’re happy to help.</p>
             <div class="stack contact" style="margin-top:10px">
-              <a href="mailto:hello@mincharge.ventures"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16v10H4z" stroke="#9ec5ff"/><path d="m4 7 8 6 8-6" stroke="#74ffd7"/></svg> hello@mincharge.ventures</a>
-              <a href="tel:+911234567890"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 4h3l2 4-2 1a12 12 0 0 0 6 6l1-2 4 2v3a2 2 0 0 1-2 2c-8.8 0-16-7.2-16-16a2 2 0 0 1 2-2z" stroke="#74ffd7"/></svg> +91 12345 67890</a>
+              <a href="mailto:hello@mincharge.ventures"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16v10H4z" stroke="#9ec5ff"/><path d="m4 7 8 6 8-6" stroke="#f4d94e"/></svg> hello@mincharge.ventures</a>
+              <a href="tel:+911234567890"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 4h3l2 4-2 1a12 12 0 0 0 6 6l1-2 4 2v3a2 2 0 0 1-2 2c-8.8 0-16-7.2-16-16a2 2 0 0 1 2-2z" stroke="#f4d94e"/></svg> +91 12345 67890</a>
             </div>
           </div>
           <div class="card reveal">
             <h3>At a glance</h3>
             <ul class="small">
-              <li>Zero capex options</li>
-              <li>App & RFID billing</li>
-              <li>Hardware‑agnostic (OCPP)</li>
-              <li>Operations & SLA</li>
-              <li>Restaurant & hub expertise</li>
+              <li>We fund and install the chargers</li>
+              <li>Pay by app or card</li>
+              <li>Works with standard EV chargers</li>
+              <li>Ongoing maintenance and support</li>
+              <li>Experience with restaurants and busy hubs</li>
             </ul>
           </div>
         </div>
@@ -884,16 +958,18 @@
     <div class="container fgrid">
       <div>
         <div class="brand" style="margin-bottom:8px">
-          <div class="logo" aria-hidden="true">
-            <img src="mincharge.ventures.png" alt="" style="width:100%; height:100%; object-fit:contain; border-radius:10px" loading="lazy" />
+          <div class="logo has-img">
+            <img src="graphics/mincharge_logo.svg" alt="MinCharge Ventures logo" width="64" height="44" />
           </div>
           <span>MinCharge Ventures</span>
         </div>
-        <p class="small">Turnkey EV charging for apartments, offices, restaurants, and business hubs. We invest, install, and operate; you earn through rent and/or per‑kWh models.</p>
+        <p class="small">EV charging infrastructure for parking lots, apartments, offices, shopping complexes, hotels, lodges, inns and restaurants. We install and operate the chargers, and you share in the revenue.</p>
       </div>
       <div>
         <div class="small" style="opacity:.9; font-weight:700; margin-bottom:6px">Explore</div>
         <div class="stack">
+          <a href="#about">About</a>
+          <a href="#trends">Why now</a>
           <a href="#benefits">Benefits</a>
           <a href="#model">Working model</a>
           <a href="#capabilities">Capabilities</a>
@@ -957,7 +1033,7 @@
         const rx = (py * -6).toFixed(2);
         const ry = (px * 6).toFixed(2);
         card.style.transform = `perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(0)`;
-        card.style.boxShadow = `0 18px 60px rgba(0,0,0,.45), ${-ry/2}px ${rx/2}px 30px rgba(110,125,255,.12)`;
+        card.style.boxShadow = `0 18px 60px rgba(0,0,0,.45), ${-ry/2}px ${rx/2}px 30px rgba(42,96,153,.12)`;
       };
       card.addEventListener('mousemove', calc);
       card.addEventListener('mouseleave', () => { bounds = null; reset(); });
@@ -968,6 +1044,43 @@
     const $ = (id) => document.getElementById(id);
     const moneyINR = (n) => '₹ ' + (Math.round(n).toLocaleString('en-IN'));
 
+    // Working-model carousel
+    (function(){
+      const track = $('wheel-track'); if(!track) return;
+      const slides = track.children, n = slides.length, dots = $('wheel-dots'), box = $('wheel');
+      let i = 0, timer = null;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      for(let k=0;k<n;k++){
+        const d = document.createElement('button');
+        d.type='button'; d.className='wheel-dot'; d.setAttribute('role','tab'); d.setAttribute('aria-label','Step '+(k+1));
+        d.addEventListener('click',()=>{ go(k); restart(); });
+        dots.appendChild(d);
+      }
+      // Hide the picture if the file is missing so the styled placeholder shows
+      track.querySelectorAll('img').forEach(im=>{
+        const hide = ()=>{ im.style.display='none'; };
+        im.addEventListener('error', hide);
+        if (im.complete && im.naturalWidth === 0) hide();
+      });
+      function go(k){
+        i = (k+n)%n;
+        track.style.transform = 'translateX(' + (-100*i) + '%)';
+        [...dots.children].forEach((d,j)=> d.setAttribute('aria-selected', String(j===i)));
+        [...slides].forEach((sl,j)=> sl.setAttribute('aria-hidden', String(j!==i)));
+      }
+      function stop(){ clearInterval(timer); timer=null }
+      function start(){ if(!reduce && !timer) timer = setInterval(()=>go(i+1), 5000) }
+      function restart(){ stop(); start() }
+      $('wheel-prev').addEventListener('click',()=>{ go(i-1); restart(); });
+      $('wheel-next').addEventListener('click',()=>{ go(i+1); restart(); });
+      box.addEventListener('mouseenter', stop); box.addEventListener('mouseleave', start);
+      box.addEventListener('focusin', stop); box.addEventListener('focusout', start);
+      box.addEventListener('keydown', e=>{
+        if(e.key==='ArrowLeft'){ go(i-1); restart(); }
+        if(e.key==='ArrowRight'){ go(i+1); restart(); }
+      });
+      go(0); start();
+    })();
     // AC calculator
     function updateAC(){
       const stalls = Math.max(0, +$('ac-stalls').value || 0);
